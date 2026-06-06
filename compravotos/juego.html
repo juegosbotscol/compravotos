@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atrapar Monedas - Juego</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="header">
+            <div class="header-top">
+                <div class="header-left">
+                    <div class="score-section">
+                        <span class="score-label">Votos:</span>
+                        <span class="score" id="score">0</span>
+                    </div>
+                </div>
+                <div class="header-right">
+                    <button class="btn-pause" id="pauseBtn">⏸️ Pausa</button>
+                    <button class="btn-restart" id="restartBtn">Reiniciar</button>
+                    <a href="index.html" class="btn-menu">Menú</a>
+                </div>
+            </div>
+            <div class="header-bottom">
+                <div class="status-messages">
+                    <div class="game-status-header" id="gameStatus"></div>
+                    <div class="game-status-baditem" id="gameStatusBadItem"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="game-area" id="gameArea">
+            <!-- Las monedas se añaden dinámicamente aquí -->
+            <div class="player" id="player">
+                <img src="img/personaje1.png" alt="Personaje" class="player-img">
+            </div>
+        </div>
+
+        <div class="instructions">
+            <p id="gameStatus"></p>
+            <p class="mobile-hint">💡 Toca y arrastra para mover</p>
+        </div>
+    </div>
+
+    <script src="juego.js"></script>
+</body>
+</html>
